@@ -11,239 +11,23 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Naol Duga">
 <meta property="og:title" content="Naol Duga">
-<meta property="og:description" content="From ETH to Wall St., I build the systems markets run on. Identity, technology and markets, from Addis Ababa to New York.">
+<meta property="og:description" content="Naol Duga builds trust infrastructure from ETH to Wall Street. Identity, technology and markets, between Addis Ababa and New York.">
 <meta property="og:url" content="https://naolduga.com/">
 <meta property="og:image" content="https://naolduga.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Naol Duga. From ETH to Wall St., I build the systems markets run on. Identity, Technology, Markets.">
+<meta property="og:image:alt" content="Naol Duga. I build trust infrastructure from ETH to Wall Street">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Naol Duga">
-<meta name="twitter:description" content="From ETH to Wall St., I build the systems markets run on. Identity, technology and markets, from Addis Ababa to New York.">
+<meta name="twitter:description" content="Naol Duga builds trust infrastructure from ETH to Wall Street. Identity, technology and markets, between Addis Ababa and New York.">
 <meta name="twitter:image" content="https://naolduga.com/assets/og-image.png">
-<meta name="description" content="Naol Duga builds market infrastructure between New York and Addis Ababa. Founder of Synestate and ETH Market Lab. Formerly CTO/Advisor at ESX and Lead Architect at Bank of America.">
+<meta name="description" content="Naol Duga builds trust infrastructure from ETH to Wall Street. Identity, technology and markets, between Addis Ababa and New York.">
 <link rel="preload" href="assets/fonts/gloock-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>
   (function(){var t='dark';try{t=localStorage.getItem('theme')||'dark';}catch(e){}document.documentElement.dataset.theme=t;})();
 </script>
 <style>
-  :root{
-    --sage:#DCE2D6;      /* highland morning */
-    --sage-deep:#C9D2C1;
-    --ink:#17221D;       /* basalt green-black */
-    --ink-soft:#4A5850;
-    --adey:#E2A62A;      /* adey abeba, the Meskel daisy */
-    --abay:#22418C;      /* Blue Nile */
-    --paper:#F3F5F0;
-    --measure:38rem;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{background:var(--sage);color:var(--ink);-webkit-text-size-adjust:100%}
-  body{font-family:"Public Sans",system-ui,sans-serif;font-size:1.0625rem;line-height:1.55;
-       padding:clamp(1.25rem,4vw,3rem)}
-  a{color:var(--abay);text-decoration-thickness:1px;text-underline-offset:.18em}
-  a:hover{text-decoration-thickness:2px}
-  :focus-visible{outline:3px solid var(--abay);outline-offset:3px;border-radius:2px}
-  .wrap{max-width:68rem;margin:0 auto}
-
-  /* ---------- hero ---------- */
-  .hero{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:2rem;
-        min-height:min(88vh,46rem);padding-bottom:clamp(2rem,6vw,4rem);border-bottom:2px solid var(--ink)}
-  .glyph{font-family:"Noto Serif Ethiopic",serif;font-weight:700;color:var(--adey);
-         font-size:clamp(9rem,34vw,26rem);line-height:.8;grid-row:1 / span 2;grid-column:2;align-self:start;
-         user-select:none}
-  .sun{font-size:1.25rem;color:var(--ink-soft)}
-  h1{font-weight:800;letter-spacing:-.035em;line-height:.9;font-size:clamp(3.4rem,11vw,8.5rem);margin:.5rem 0 1.5rem}
-  .lede{margin-top:.5rem;font-size:clamp(1.25rem,2.4vw,1.6rem);line-height:1.35;max-width:30ch;font-weight:500}
-  .lede em{font-style:normal;color:var(--ink-soft)}
-
-  /* ---------- sections ---------- */
-  section{display:grid;grid-template-columns:minmax(9rem,14rem) minmax(0,1fr);gap:1rem 3rem;
-          padding:clamp(2.5rem,6vw,4.5rem) 0;border-bottom:1px solid var(--ink-soft)}
-  h2{font-size:1.05rem;font-weight:700;letter-spacing:-.01em;padding-top:.3rem}
-  h3{font-size:1.4rem;font-weight:700;letter-spacing:-.02em;line-height:1.2}
-  p{max-width:var(--measure)}
-  .muted{color:var(--ink-soft)}
-
-  /* now */
-  .ventures{display:grid;gap:0}
-  .venture{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.25rem 1.5rem;padding:1.25rem 0;
-           border-top:1px solid var(--sage-deep)}
-  .venture:first-child{border-top:0;padding-top:0}
-  .venture p{grid-column:1}
-  .venture .role{grid-column:2;grid-row:1;color:var(--ink-soft);font-size:.95rem;white-space:nowrap;padding-top:.35rem}
-
-  /* thesis: the one loud moment after the hero */
-  .thesis{background:var(--ink);color:var(--paper);margin:0 calc(-1 * clamp(1.25rem,4vw,3rem));
-          padding:clamp(3rem,8vw,6rem) clamp(1.25rem,4vw,3rem);border:0}
-  .thesis .inner{max-width:68rem;margin:0 auto}
-  .thesis blockquote{font-size:clamp(1.9rem,4.2vw,3.3rem);font-weight:700;line-height:1.08;letter-spacing:-.03em;max-width:20ch}
-  .thesis blockquote span{color:var(--adey)}
-  .thesis p{margin-top:1.5rem;color:#C3CCC5;max-width:42rem}
-  .thesis a{color:var(--adey)}
-
-  /* interests */
-  .threads{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2rem 2.5rem}
-  .threads li h3{font-size:1.15rem;margin-bottom:.35rem}
-  .intro{margin-bottom:1.75rem;font-size:1.15rem;line-height:1.45}
-  .threads li p{font-size:1rem;color:var(--ink-soft)}
-
-  /* path: a real sequence, so it gets an ordered list */
-  .path{list-style:none;position:relative;padding-left:1.75rem}
-  .path::before{content:"";position:absolute;left:.4rem;top:.5rem;bottom:.5rem;width:2px;background:var(--ink)}
-  .path li{position:relative;padding-bottom:1.75rem}
-  .path li:last-child{padding-bottom:0}
-  .path li::before{content:"";position:absolute;left:-1.75rem;top:.35rem;width:.85rem;height:.85rem;border-radius:50%;
-                   background:var(--sage);border:2px solid var(--ink)}
-  .path li.now::before{background:var(--adey)}
-  .path .place{font-weight:700}
-  .path p{color:var(--ink-soft);font-size:1rem}
-
-  /* writing */
-  .posts{list-style:none}
-  .posts li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;padding:.7rem 0;border-top:1px solid var(--sage-deep)}
-  .posts li:first-child{border-top:0;padding-top:0}
-  .posts a{font-weight:500}
-  .posts .about{color:var(--ink-soft);font-size:.95rem}
-
-  footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding:2rem 0 1rem;font-size:.95rem}
-  footer nav{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem}
-
-  @media (max-width:720px){
-    .hero{grid-template-columns:1fr;min-height:auto}
-    .glyph{grid-column:1;grid-row:auto;order:-1;font-size:clamp(8rem,52vw,14rem)}
-    section{grid-template-columns:1fr}
-    .venture{grid-template-columns:1fr}
-    .venture .role{grid-column:1;grid-row:auto;padding-top:0}
-    .posts li{grid-template-columns:1fr;gap:0}
-  }
-
-  /* menu */
-  html{scroll-behavior:smooth}
-  .topnav{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:1rem;
-          background:var(--sage);margin:0 calc(-1 * clamp(1.25rem,4vw,3rem));padding:.8rem clamp(1.25rem,4vw,3rem);
-          border-bottom:1px solid var(--sage-deep)}
-  .topnav .mark{font-weight:800;color:var(--ink);text-decoration:none;letter-spacing:-.02em;font-size:1.05rem}
-  .topnav .mark span{opacity:0;transition:opacity .25s}
-  .topnav.scrolled .mark span{opacity:1}
-  .topnav ul{list-style:none;display:flex;gap:1.5rem;margin-left:auto}
-  .topnav ul a{color:var(--ink);text-decoration:none;font-weight:500}
-  .topnav ul a:hover,.topnav ul a[aria-current="true"]{color:var(--abay);text-decoration:underline;text-underline-offset:.3em}
-  .menu-btn{display:none;font:inherit;font-weight:600;background:none;border:2px solid var(--ink);color:var(--ink);
-            border-radius:999px;padding:.3rem 1rem;cursor:pointer}
-  section,header{scroll-margin-top:0}
-  h2[id]{scroll-margin-top:calc(var(--navh,4.2rem) + 1.75rem)}
-
-  /* accordions */
-  .accs details{border-top:1px solid var(--ink-soft)}
-  .accs > details:last-child{border-bottom:1px solid var(--ink-soft)}
-  .acc summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto 1.5rem;gap:1rem;align-items:baseline;
-               padding:1rem 0}
-  .acc summary::-webkit-details-marker{display:none}
-  .acc summary .t{font-size:1.3rem;font-weight:700;letter-spacing:-.02em}
-  .acc summary .role{color:var(--ink-soft);font-size:.95rem}
-  .acc summary::after{content:"";grid-column:3;justify-self:end;width:.7rem;height:.7rem;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);
-                      transform:translateY(-.15rem) rotate(45deg);transition:transform .25s}
-  .acc[open] summary::after{transform:translateY(.15rem) rotate(-135deg)}
-  .acc summary:hover .t{color:var(--abay)}
-  .acc .body{padding:0 2.5rem 1.25rem 0}
-  .acc .body p+p{margin-top:.5rem}
-  .acc[open] .body{animation:open .3s ease-out}
-  @keyframes open{from{opacity:0;transform:translateY(-.4rem)}to{opacity:1;transform:none}}
-  .threads.accs{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:0 2.5rem}
-  .threads.accs li details{border-bottom:0}
-  .threads.accs li{border-bottom:1px solid var(--ink-soft)}
-  .threads .acc summary .t{font-size:1.1rem}
-  .threads .acc summary{grid-template-columns:minmax(0,1fr) 1.5rem}
-  .threads .acc summary::after{grid-column:2}
-  .threads .acc .body p{color:var(--ink-soft);font-size:1rem}
-
-  @media (max-width:720px){
-    .menu-btn{display:block}
-    .topnav ul{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--sage);
-               border-bottom:2px solid var(--ink);padding:.5rem clamp(1.25rem,4vw,3rem) 1rem}
-    .topnav.open ul{display:flex}
-    .topnav ul a{display:block;padding:.75rem 0;font-size:1.4rem;font-weight:700;border-top:1px solid var(--sage-deep)}
-    .acc .body{padding-right:0}
-    .acc summary{grid-template-columns:minmax(0,1fr) 1.5rem;gap:.1rem 1rem}
-    .acc summary .role{grid-row:2;grid-column:1}
-    .acc summary::after{grid-column:2;grid-row:1}
-  }
-  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.acc[open] .body{animation:none}.acc summary::after{transition:none}}
-
-  /* background: contour lines of an imagined highland, like a survey map of the Rift */
-  .topo{position:fixed;inset:0;width:100vw;height:100lvh;z-index:-1;pointer-events:none}
-  .wrap{position:relative}
-  .thesis{position:relative;overflow:hidden;display:block}
-  .thesis .inner{position:relative}
-  .topo-band{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-  .topnav{background:rgba(220,226,214,.9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-  @media (max-width:720px){.topnav ul{background:var(--sage)}}
-
-  /* icons */
-  .ico{width:1.5rem;height:1.5rem;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-  .acc summary .t{display:inline-flex;align-items:center;gap:.7rem}
-  .acc summary .t .ico{color:var(--abay)}
-  .threads .acc summary .t .ico{width:1.3rem;height:1.3rem}
-
-  /* thesis with Baran's three networks */
-  .thesis .inner{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:3rem;align-items:end}
-  .thesis p+p{margin-top:1rem}
-  .baran{margin:0}
-  .baran .nets{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-  .baran svg{width:100%;height:auto;display:block}
-  .baran .edges line{stroke:rgba(243,245,240,.45);stroke-width:1}
-  .baran .node{fill:var(--paper)}
-  .baran .hub{fill:var(--adey)}
-  .baran .nets span{display:block;text-align:center;margin-top:.6rem;font-weight:600;color:var(--paper);font-size:.95rem}
-  .baran figcaption{margin-top:1.25rem;color:#9AA79F;font-size:.85rem;text-align:center}
-  @media (max-width:860px){.thesis .inner{grid-template-columns:1fr}}
-
-  .nod{margin-top:.75rem}
-  .nod mark{background:linear-gradient(transparent 50%,rgba(226,166,42,.55) 50%);color:var(--ink);font-weight:700;font-size:1.15rem;padding:0 .15em}
-  .nod cite{font-style:italic}
-
-  .podcast{padding-bottom:2rem;margin-bottom:1.5rem;border-bottom:2px solid var(--ink)}
-  .pod-head{display:flex;align-items:center;gap:.75rem;margin-bottom:.6rem}
-  .pod-head h3{font-size:clamp(1.6rem,3vw,2.2rem);letter-spacing:-.03em}
-  .pod-head h3 a{color:var(--ink);text-decoration:none}
-  .pod-head h3 a:hover{color:var(--abay)}
-  .pod-ico{width:2rem;height:2rem;color:var(--abay)}
-  .podcast p+p{margin-top:.6rem}
-
-  .pillars{display:flex;flex-wrap:wrap;gap:.4rem clamp(.6rem,2vw,1.4rem);margin-top:1.25rem}
-  .pillars mark{background:linear-gradient(transparent 55%,var(--adey) 55%);color:var(--ink);font-weight:800;
-                font-size:clamp(1.15rem,5.4vw,2.3rem);letter-spacing:-.03em;line-height:1.1;padding:0 .1em}
-  mark.hl{background:linear-gradient(transparent 55%,rgba(226,166,42,.55) 55%);color:inherit;font-weight:600;padding:0 .1em}
-
-  /* themes: dark is the default */
-  :root{--band:#17221D;--band-text:#C3CCC5;--band-muted:#9AA79F;--nav-bg:rgba(220,226,214,.9)}
-  html[data-theme="dark"]{
-    --sage:#121A16; --sage-deep:#24302A; --ink:#E4EAE1; --ink-soft:#9DAAA2;
-    --abay:#9DB4F5; --paper:#F3F5F0; --band:#1C2A23; --nav-bg:rgba(18,26,22,.88);
-  }
-  html{transition:background-color .3s}
-  .thesis{background:var(--band)}
-  .thesis p{color:var(--band-text)}
-  .baran figcaption{color:var(--band-muted)}
-  .topnav{background:var(--nav-bg)}
-  @media (max-width:720px){.topnav ul{background:var(--sage)}}
-  html[data-theme="dark"] .pillars mark{background:var(--adey);color:#121A16;padding:0 .2em}
-  html[data-theme="dark"] .nod mark,html[data-theme="dark"] mark.hl{background:rgba(226,166,42,.28);color:var(--ink)}
-
-  .theme-btn{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;
-             color:var(--ink);font-size:1.25rem;line-height:1;transition:transform .4s cubic-bezier(.6,0,.2,1)}
-  .theme-btn:hover{color:var(--adey)}
-  .theme-btn:focus-visible{outline:3px solid var(--abay);outline-offset:2px}
-  .theme-btn.spin{transform:rotate(180deg)}
-  .sun{margin-left:-.55rem}
-  .topnav .tools{display:flex;align-items:center;gap:.75rem}
-  @media (prefers-reduced-motion:reduce){html{transition:none}.theme-btn{transition:none}}
-
-  /* name set in caps, with smaller caps after the initials */
-  .sc{text-transform:uppercase;font-size:.78em;letter-spacing:.01em}
-  h1 .sc{font-size:.76em}
 @font-face{font-family:'Gloock';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/gloock-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:'Gloock';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/gloock-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
 @font-face{font-family:'Public Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/public-sans-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
@@ -251,333 +35,417 @@
 @font-face{font-family:'Public Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/public-sans-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
 @font-face{font-family:'Noto Serif Ethiopic';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/noto-serif-ethiopic-ethiopic-400-normal.woff2) format('woff2');unicode-range:U+1200-139F, U+2D80-2DDF, U+AB00-AB2F}
 @font-face{font-family:'Noto Serif Ethiopic';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/noto-serif-ethiopic-ethiopic-700-normal.woff2) format('woff2');unicode-range:U+1200-139F, U+2D80-2DDF, U+AB00-AB2F}
-  /* type: Gloock for display (engraved, certificate like), Public Sans for reading */
-  :root{--display:"Gloock","Noto Serif Ethiopic",Georgia,serif;--text:"Public Sans",system-ui,sans-serif}
-  body{font-family:var(--text)}
+:root,html[data-theme="light"]{--bg:#ECE2D0;--ink:#2B2420;--soft:#6E5F50;--green:#5B6838;--brass:#A9843B;--line:#D5C6AB}
+html[data-theme="dark"]{--bg:#1E1915;--ink:#ECE2D0;--soft:#B2A38F;--green:#9AA56E;--brass:#C9A256;--line:#3A3129}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);color:var(--ink);-webkit-text-size-adjust:100%}
+body{font-family:"Public Sans",system-ui,sans-serif;font-size:1.0625rem;line-height:1.6;min-height:100svh;display:grid;place-items:center;padding:3rem 1.5rem}
+::selection{background:#D6A54C;color:#2B2420}
+a{color:var(--ink);text-decoration-thickness:1px;text-underline-offset:.2em;text-decoration-color:var(--soft)}
+a:hover{color:var(--green);text-decoration-color:var(--green)}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:2px}
+main{width:100%;max-width:30rem}
+.foot{justify-content:center}
+main > .glyph, main > h1, main > .line, main > .tags{text-align:left}
+.glyph{font-family:"Noto Serif Ethiopic",serif;font-weight:700;color:var(--brass);font-size:4.5rem;line-height:1;display:block;margin-bottom:1.5rem}
+h1{font-family:"Gloock",Georgia,serif;font-weight:400;font-size:clamp(2.2rem,8vw,3rem);line-height:1;white-space:nowrap}
+.sc{text-transform:uppercase;font-size:.76em;letter-spacing:.02em}
+.ini{color:var(--green)}
+.line{margin-top:.9rem;color:var(--soft)}
+ul{list-style:none;margin-top:2.25rem;border-top:1px solid var(--line)}
+li{border-bottom:1px solid var(--line)}
+li a{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;text-decoration:none}
+li a span{color:var(--soft);font-size:.92rem}
+li a:hover span{color:var(--green)}
+.foot{margin-top:2.25rem;display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;font-size:.95rem;color:var(--soft)}
+.foot a{color:var(--soft)}
+.theme-btn{all:unset;cursor:pointer;position:fixed;top:1rem;right:1rem;width:2.4rem;height:2.4rem;display:grid;place-items:center;border-radius:50%;color:var(--soft);font-size:1.1rem}
+.theme-btn:hover{color:var(--brass)}
+.theme-btn:focus-visible{outline:2px solid var(--green)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.1rem}
+.tags span{font-family:"Gloock",serif;font-size:1rem;padding:.18rem .55rem .08rem;color:#F4EDE1}
+.tags span:nth-child(1){background:#5B6838}.tags span:nth-child(2){background:#D6A54C;color:#2B2420}.tags span:nth-child(3){background:#A4482F}
 
-  h1,.thesis blockquote,.venture h3,.acc summary .t,.pod-head h3,.pillars mark,.topnav .mark{font-family:var(--display);font-weight:400}
-  h1{letter-spacing:-.01em;line-height:.92}
-  h1 .sc{font-size:.74em;letter-spacing:.02em}
-  .thesis blockquote{letter-spacing:-.01em;line-height:1.05}
-  .venture h3,.pod-head h3{letter-spacing:0}
-  .acc summary .t{letter-spacing:0}
-  .pillars mark{letter-spacing:0}
-  .topnav .mark{letter-spacing:.01em;font-size:1.1rem}
-  h2,.path .place{font-family:var(--text)}
-  .glyph{font-family:"Noto Serif Ethiopic",serif;line-height:1;margin-top:1.5rem}
-  @media (max-width:720px){.glyph{margin-top:.75rem;margin-bottom:-1rem;font-size:clamp(7rem,40vw,11rem)}}
+/* rotating pentagram of links */
+.penta{--D:min(22rem,calc(100vw - 7rem));position:relative;width:var(--D);height:var(--D);margin:3.25rem auto 1rem}
+.spin{position:absolute;inset:0;animation:spin 90s linear infinite}
+.spin > svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.ring{fill:none;stroke:var(--line);stroke-width:.6}
+.pent{fill:none;stroke:var(--line);stroke-width:.6}
+.star{fill:none;stroke:var(--brass);stroke-width:1;stroke-linejoin:round;opacity:.85}
+.pulse{fill:#D6A54C}
+.node{position:absolute;left:50%;top:50%;width:0;height:0;text-decoration:none;
+      transform:rotate(var(--a)) translateX(calc(var(--D) * .46)) rotate(calc(-1 * var(--a)))}
+.node .c{position:absolute;left:0;top:0;width:0;height:0;animation:spin 90s linear infinite reverse}
+.pill{position:absolute;left:0;top:0;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:.45rem;white-space:nowrap;
+      background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.32rem .75rem;font-size:.92rem;color:var(--ink);
+      transition:border-color .2s,color .2s}
+.pi{width:1rem;height:1rem;flex:none;fill:none;stroke:var(--dot);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.node:hover .pi,.node:focus-visible .pi{stroke:var(--green)}
+.node:hover .pill,.node:focus-visible .pill{border-color:var(--green);color:var(--green)}
+.node:focus-visible{outline:none}
+.node:focus-visible .pill{outline:2px solid var(--green);outline-offset:2px}
+.penta:hover .spin,.penta:hover .c,.penta:focus-within .spin,.penta:focus-within .c{animation-play-state:paused}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width:420px){.pill{font-size:.82rem;padding:.26rem .6rem}}
+@media (prefers-reduced-motion:reduce){.spin,.node .c{animation:none}.pulse{display:none}}
 
-  /* palette: black, white, green, red, yellow and gold */
-  :root,html[data-theme="light"]{
-    --sage:#FFFFFF; --sage-deep:#E2E2DE; --ink:#000000; --ink-soft:#4F4F4F; --paper:#FFFFFF;
-    --abay:#0A7A3D;   /* green: links, icons */
-    --adey:#C9971C;   /* gold: the mark, hubs */
-    --yellow:#FCD116; --red:#C8102E; --green:#0A7A3D;
-    --band:#000000; --band-text:#D6D6D6; --band-muted:#9A9A9A; --nav-bg:rgba(255,255,255,.9);
-    --clay:#C8102E; --panel:rgba(0,0,0,.035); --node:#000000; --code-bg:#000000; --code-ink:#E6E6E6;
-  }
-  html[data-theme="dark"]{
-    --sage:#000000; --sage-deep:#2A2A2A; --ink:#FFFFFF; --ink-soft:#B0B0B0; --paper:#FFFFFF;
-    --abay:#3FBF73; --adey:#E3B23C; --yellow:#FCD116; --red:#FF4757; --green:#3FBF73;
-    --band:#063A1E; --band-text:#DCE8DF; --band-muted:#9FB8A6; --nav-bg:rgba(0,0,0,.86);
-    --clay:#FF4757; --panel:rgba(255,255,255,.06); --node:#2E2E2E; --code-bg:#111111; --code-ink:#E6E6E6;
-  }
-  ::selection{background:var(--yellow);color:#000}
+/* refined palette: softer contrast, warmer neutrals */
+:root,html[data-theme="light"]{--bg:#EFE7DA;--ink:#2E2723;--soft:#76685B;--green:#58663F;--brass:#9C7A3C;--line:#DCCFBA;--pillbg:#F5EFE5;--star:#9C7A3C}
+html[data-theme="dark"]{--bg:#181512;--ink:#E7DDCD;--soft:#A3978A;--green:#A3AE7E;--brass:#C4A266;--line:#332B24;--pillbg:#1F1B17;--star:#C4A266}
+body{transition:background-color .3s}
+/* subtle focus tags: tinted text with a hairline, no solid fills */
+.tags{gap:.5rem}
+.tags span,.tags span:nth-child(1),.tags span:nth-child(2),.tags span:nth-child(3){background:transparent;font-family:"Public Sans",sans-serif;font-size:.82rem;font-weight:600;letter-spacing:.02em;padding:.18rem .6rem;border:1px solid currentColor;border-radius:999px}
+.tags span:nth-child(1){color:#6C7A4C}.tags span:nth-child(2){color:#A27F37}.tags span:nth-child(3){color:#9A5139}
+html[data-theme="dark"] .tags span:nth-child(1){color:#A3AE7E}html[data-theme="dark"] .tags span:nth-child(2){color:#D2AF6B}html[data-theme="dark"] .tags span:nth-child(3){color:#C98A6E}
+.tags span{opacity:.9}
+/* stronger pentagram */
+.ring,.pent{stroke:var(--soft);stroke-width:.7;opacity:.45}
+.star{stroke:var(--star);stroke-width:1.4;opacity:1}
+.pulse{fill:var(--star)}
+.pill{background:var(--pillbg);border-color:var(--line);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+/* mobile */
+@media (max-width:480px){
+  body{padding:2.25rem 1.1rem 2rem;place-items:start center}
+  .glyph{font-size:3.5rem;margin-bottom:1rem}
+  .penta{--D:min(17rem,calc(100vw - 9.5rem));margin:3rem auto 1.25rem}
+  .pill{font-size:.78rem;padding:.24rem .55rem;gap:.35rem}
+  .pi{width:.85rem;height:.85rem}
+  .foot{gap:.35rem .9rem;font-size:.9rem}
+  .theme-btn{top:.6rem;right:.6rem}
+}
+html,body{overflow-x:hidden}
 
-  .thesis p{color:var(--band-text)}
-  .baran figcaption{color:var(--band-muted)}
-  .baran .edges line{stroke:rgba(255,255,255,.5)}
-  /* the three words carry three of the colors */
-  .pillars mark,html[data-theme="dark"] .pillars mark{background:none;padding:.08em .28em .02em;color:#fff}
-  .pillars mark:nth-child(1){background:var(--green)}
-  .pillars mark:nth-child(2){background:var(--yellow);color:#000}
-  .pillars mark:nth-child(3){background:var(--red)}
-  html[data-theme="dark"] .pillars mark:nth-child(1){background:#0A7A3D}
-  html[data-theme="dark"] .pillars mark:nth-child(2){background:var(--yellow);color:#000}
-  html[data-theme="dark"] .pillars mark:nth-child(3){background:#C8102E}
-  .nod mark,mark.hl,html[data-theme="dark"] .nod mark,html[data-theme="dark"] mark.hl{background:linear-gradient(transparent 55%,var(--yellow) 55%);color:var(--ink)}
-  html[data-theme="dark"] .nod mark,html[data-theme="dark"] mark.hl{background:linear-gradient(transparent 55%,rgba(252,209,22,.45) 55%)}
-  .topnav ul a:hover,.topnav ul a[aria-current="true"]{text-decoration-color:var(--red)}
-  .acc[open] summary::after{border-color:var(--red)}
-  .path li.now::before{background:var(--yellow)}
-  .thesis blockquote span{color:var(--yellow)}
-  .tch{color:var(--adey);font-family:"Noto Serif Ethiopic",serif;font-weight:700}
-  .ini{color:var(--green)}
-  .topnav .mark .tch{opacity:1}
-  /* name on one line */
-  h1{white-space:nowrap;font-size:clamp(2.4rem,10.5vw,7rem);line-height:1;margin-top:.75rem}
+/* top right controls */
+.ctrl{position:fixed;top:1rem;right:1rem;z-index:30;display:flex;align-items:center;gap:.25rem}
+.ctrl .theme-btn{position:static}
+.burger{all:unset;cursor:pointer;width:2.4rem;height:2.4rem;border-radius:50%;display:grid;place-content:center;gap:4px}
+.burger span{display:block;width:18px;height:1.5px;background:var(--soft);border-radius:2px;transition:transform .25s,opacity .25s}
+.burger:hover span{background:var(--brass)}
+.burger:focus-visible{outline:2px solid var(--green)}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
+.social{position:absolute;top:calc(100% + .4rem);right:0;min-width:11.5rem;background:var(--pillbg);border:1px solid var(--line);border-radius:12px;
+        padding:.4rem;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.social ul{list-style:none;margin:0;border:0}
+.social li{border:0}
+.social a{display:flex;justify-content:flex-start;align-items:center;gap:.7rem;padding:.55rem .7rem;border-radius:8px;text-decoration:none;color:var(--ink);font-size:.95rem}
+.social a:hover,.social a:focus-visible{background:var(--bg);color:var(--green);outline:none}
+.social svg{width:1.1rem;height:1.1rem;fill:none;stroke:var(--brass);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.social a:hover svg{stroke:var(--green)}
+/* footer */
+.foot{margin-top:2rem;display:flex;flex-direction:column;align-items:center;gap:.2rem;font-size:.9rem;color:var(--soft)}
+.foot a{color:var(--soft)}
+@media (max-width:480px){.ctrl{top:.6rem;right:.6rem}}
+
+/* ticker tape: a nod to tickertape synesthesia and to markets */
+body{padding-bottom:4.5rem}
+.ticker{position:fixed;left:0;right:0;bottom:0;z-index:20;overflow:hidden;border-top:1px solid var(--line);background:var(--bg);
+        -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;width:max-content;animation:tick 70s linear infinite}
+.run{display:flex;flex:none}
+.ticker span{padding:.55rem 1.4rem .5rem 0;font-size:.72rem;font-weight:600;letter-spacing:.14em;color:var(--soft);white-space:nowrap;opacity:.75;font-variant-numeric:tabular-nums}
+.ticker i{font-style:normal;font-size:.6rem;margin-left:.35rem;vertical-align:.08em}
+.ticker .up{color:var(--green)}
+.ticker .fl{color:var(--brass);opacity:.7}
+.ticker:hover .track{animation-play-state:paused}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.track{animation:none}}
+@media (max-width:480px){body{padding-bottom:4rem}.ticker span{font-size:.66rem;padding-right:1.1rem}}
+
+/* elegance pass */
+body{padding:clamp(2.5rem,6vh,4rem) clamp(1.25rem,5vw,3rem) 4.5rem}
+main{max-width:64rem;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:clamp(2.5rem,6vw,5.5rem)}
+.intro{max-width:27rem}
+.glyph{font-size:3.4rem;margin-bottom:2rem;opacity:.95}
+h1{font-size:clamp(2.4rem,5vw,3.3rem);letter-spacing:.005em}
+.line{margin-top:1.1rem;font-size:1.05rem;line-height:1.65;color:var(--soft);max-width:25rem}
+.tags{margin-top:1.6rem;gap:.45rem}
+.tags span{font-weight:500;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;padding:.22rem .7rem;border-width:.5px;opacity:.85}
+.penta{--D:min(21rem,38vw);margin:0}
+.star{stroke-width:1.15}
+.ring,.pent{stroke-width:.5;opacity:.35}
+.pill{font-size:.86rem;padding:.34rem .8rem;box-shadow:none;letter-spacing:.005em}
+html[data-theme="light"] .pill{box-shadow:0 1px 0 rgba(46,39,35,.06)}
+.ticker{border-top-width:.5px;background:color-mix(in srgb,var(--bg) 92%,transparent);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.ticker span{font-size:.66rem;letter-spacing:.2em;opacity:.6;padding:.6rem 1.6rem .55rem 0}
+.ctrl{top:1.25rem;right:1.25rem}
+.theme-btn,.burger{opacity:.8}.theme-btn:hover,.burger:hover{opacity:1}
+@media (max-width:860px){
+  main{grid-template-columns:1fr;max-width:30rem;gap:3.25rem}
+  .penta{--D:min(18rem,calc(100vw - 9.5rem));margin:0 auto}
+}
+@media (max-width:480px){
+  body{padding:2.25rem 1.25rem 4rem}
+  .glyph{font-size:2.9rem;margin-bottom:1.4rem}
+  .ctrl{top:.7rem;right:.7rem}
+  .penta{--D:min(17rem,calc(100vw - 9.5rem))}
+  .pill{font-size:.76rem;padding:.24rem .55rem}
+}
+.tags span,.tags span:nth-child(1),.tags span:nth-child(2),.tags span:nth-child(3){font-size:.64rem;font-weight:500;letter-spacing:.14em;padding:.2rem .65rem;opacity:.72;border-width:1px}
+
+/* background: a slow wireframe globe, with principals and their orbiting agents */
+.bgfx{position:fixed;inset:0;width:100vw;height:100vh;z-index:-1;pointer-events:none}
+main{position:relative;z-index:1}
+.ctrl{position:fixed;z-index:40}
+
+/* grouped menu */
+.social{width:min(26rem,calc(100vw - 1.5rem));min-width:0;display:grid;grid-template-columns:1fr 1fr;gap:.25rem .5rem;padding:.6rem;max-height:calc(100vh - 5rem);overflow:auto}
+.grp{padding:.25rem 0}
+.gh{font-size:.66rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);opacity:.75;padding:.35rem .7rem .2rem}
+.social a{padding:.45rem .7rem;font-size:.92rem}
+@media (max-width:480px){.social{grid-template-columns:1fr 1fr;right:-.1rem}.social a{font-size:.88rem;padding:.42rem .55rem;gap:.55rem}}
+
+.social[hidden]{display:none !important}
+.copy{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:flex;align-items:center;gap:.7rem;padding:.45rem .7rem;border-radius:8px;color:var(--ink);font-size:.86rem;user-select:text}
+.copy:hover,.copy:focus-visible{background:var(--bg);color:var(--green)}
+.copy svg{width:1.1rem;height:1.1rem;flex:none;fill:none;stroke:var(--brass);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.copy .addr{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.copy .cp{font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.copy.done .cp{color:var(--green)}
+.mailrow{grid-column:1 / -1;border-top:1px solid var(--line);margin-top:.35rem;padding-top:.35rem}
+.social a span{white-space:nowrap}
+
+.side{display:flex;flex-direction:column;align-items:center}
+.also{margin-top:2.6rem;max-width:22rem;text-align:center;font-family:"Gloock",Georgia,serif;font-size:1.02rem;line-height:1.5;color:var(--soft);opacity:.9}
+.also span{color:var(--ink)}
+@media (max-width:860px){.also{margin-top:2.4rem}}
+@media (max-width:480px){.also{font-size:.96rem;max-width:18rem}}
+
+/* alignment pass: intro and pentagram share one center line; the aside sits under the star */
+main{max-width:66rem;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"intro penta" ". also";align-items:center;column-gap:clamp(3rem,7vw,6.5rem);row-gap:2.25rem}
+.intro{grid-area:intro;align-self:center}
+.side{display:contents}
+.penta{grid-area:penta;justify-self:center}
+.also{grid-area:also;justify-self:center;margin-top:0;max-width:21rem;
+      font-family:"Public Sans",system-ui,sans-serif;font-style:italic;font-weight:400;font-size:.95rem;line-height:1.6;letter-spacing:.005em;opacity:1}
+.also span{font-style:normal;font-weight:500}
+/* type refinements */
+.glyph{font-size:3rem;margin:0 0 1.75rem -.15rem}
+h1{font-size:clamp(2.5rem,5vw,3.4rem);letter-spacing:.01em}
+h1 .sc{letter-spacing:.035em}
+.line{font-size:1.08rem;line-height:1.6;margin-top:1rem;max-width:24rem;font-weight:400}
+.tags{margin-top:1.5rem}
+@media (max-width:860px){
+  main{grid-template-columns:1fr;grid-template-areas:"intro" "penta" "also";max-width:30rem;row-gap:3rem;justify-items:stretch}
+  .penta{justify-self:center}
+  .also{margin-top:-.75rem}
+}
+@media (max-width:480px){
+  .glyph{font-size:2.6rem;margin-bottom:1.25rem}
+  h1{font-size:2.45rem}
+  .line{font-size:1rem}
+  .also{font-size:.9rem;max-width:17rem}
+}
+
+/* interests as part of the intro, not a caption */
+main{grid-template-areas:"intro penta"}
+.also{grid-area:auto;justify-self:start;text-align:left;margin-top:1.75rem;padding-top:1.4rem;border-top:1px solid var(--line);max-width:24rem;
+      font-family:"Public Sans",system-ui,sans-serif;font-style:normal;font-size:.98rem;line-height:1.65;color:var(--soft)}
+.also span{font-style:normal;font-weight:500;color:var(--ink)}
+@media (max-width:860px){main{grid-template-areas:"intro" "penta"}.also{margin-top:1.5rem}}
+@media (max-width:480px){.also{font-size:.94rem;max-width:none}}
+
+/* trust, highlighted */
+.trust{font-family:"Gloock",Georgia,serif;font-style:normal;font-size:1.22em;line-height:1;color:var(--brass);letter-spacing:.01em;
+       background:linear-gradient(transparent 72%,color-mix(in srgb,var(--brass) 22%,transparent) 72%);padding:0 .08em}
+/* lighter pentagram */
+.star{stroke-width:.75;opacity:.7}
+.ring,.pent{stroke-width:.45;opacity:.28}
+.pulse{opacity:.8}
+/* small design refinements */
+.line{color:var(--soft)}
+.tags{margin-top:1.4rem}
+.also{margin-top:1.6rem;padding-top:1.3rem}
+.pill{border-color:color-mix(in srgb,var(--line) 85%,transparent)}
+.trust{background:none;padding:0;font-size:1.25em;font-style:italic;letter-spacing:0}
+@font-face{font-family:'Old Standard TT';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/old-standard-tt-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Old Standard TT';font-style:italic;font-weight:400;font-display:swap;src:url(assets/fonts/old-standard-tt-latin-400-italic.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Old Standard TT';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/old-standard-tt-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IM Fell English';font-style:italic;font-weight:400;font-display:swap;src:url(assets/fonts/im-fell-english-latin-400-italic.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+/* 1920s paper: aged newsprint by day, an inked proof by night */
+:root,html[data-theme="light"]{--bg:#E8DCC2;--ink:#231A12;--soft:#5E4E3C;--green:#4E5A33;--brass:#8A6424;--line:#C9B898;--pillbg:#EFE5CF;--star:#8A6424}
+html[data-theme="dark"]{--bg:#16120E;--ink:#E9DDC4;--soft:#A89880;--green:#A2A877;--brass:#C29A55;--line:#3A3027;--pillbg:#1D1813;--star:#C29A55}
+body{font-family:"Old Standard TT",Georgia,serif}
+/* paper grain, foxing and a soft vignette */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(120% 90% at 50% 45%,transparent 55%,rgba(60,38,14,.16) 100%),
+             radial-gradient(18rem 12rem at 12% 88%,rgba(140,96,40,.07),transparent 70%),
+             radial-gradient(14rem 10rem at 88% 14%,rgba(140,96,40,.06),transparent 70%)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.16;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+html[data-theme="dark"] body::before{background:radial-gradient(120% 90% at 50% 45%,transparent 50%,rgba(0,0,0,.45) 100%)}
+html[data-theme="dark"] body::after{mix-blend-mode:screen;opacity:.07}
+/* type: letterpress serif body, Fell italic for the one word that matters */
+.line{font-family:"Old Standard TT",Georgia,serif;font-size:1.16rem;line-height:1.55;color:var(--soft)}
+.trust{font-family:"IM Fell English",Georgia,serif;font-style:italic;font-size:1.3em;color:var(--brass);letter-spacing:.005em}
+.also{font-family:"Old Standard TT",Georgia,serif;font-size:1.04rem;line-height:1.6;border-top:0;padding-top:1.2rem;position:relative}
+.also::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.also span{font-weight:700}
+.tags span,.tags span:nth-child(1),.tags span:nth-child(2),.tags span:nth-child(3){font-family:"Old Standard TT",Georgia,serif;font-weight:400;font-size:.7rem;letter-spacing:.18em;border-radius:2px;opacity:.85}
+.pill{font-family:"Old Standard TT",Georgia,serif;font-size:.9rem;border-radius:3px;letter-spacing:.01em}
+.ticker span{font-family:"Old Standard TT",Georgia,serif;font-weight:400;font-size:.7rem;letter-spacing:.22em}
+.social a,.copy{font-family:"Old Standard TT",Georgia,serif;font-size:.98rem}
+.gh{font-family:"Old Standard TT",Georgia,serif;font-weight:400;letter-spacing:.2em}
+.social{border-radius:4px}
+h1{color:var(--ink)}
 </style>
 </head>
 <body>
-<canvas class="topo" id="topo" aria-hidden="true"></canvas>
-<div class="wrap">
-<nav class="topnav" aria-label="Sections">
-  <a class="mark" href="#top" aria-label="Naol Duga, back to top"><span class="tch">ቾ</span> <span><span class="ini">N</span><span class="sc">aol</span> <span class="ini">D</span><span class="sc">uga</span></span></a>
-    <ul id="menu">
-    <li><a href="#now">Now</a></li>
-    <li><a href="#trust">Trust</a></li>
-    <li><a href="#interests">Interests</a></li>
-    <li><a href="#path">Path</a></li>
-    <li><a href="#listen">Podcast &amp; writing</a></li>
-  </ul>
-  <div class="tools"><button class="theme-btn" type="button" aria-label="Switch to light mode">☼</button><button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button></div>
-</nav>
-
-  <header class="hero" id="top">
-    <div class="glyph" aria-hidden="true">ቾ</div>
-    <div>
-      <p class="sun"><button class="theme-btn" type="button" aria-label="Switch to light mode">☼</button></p>
-      <h1 aria-label="Naol Duga">
-        <span aria-hidden="true"><span class="ini">N</span><span class="sc">aol</span> <span class="ini">D</span><span class="sc">uga</span></span>
-      </h1>
-      <p class="lede">From ETH to Wall&nbsp;St., I build the systems markets run on.</p>
-      <p class="pillars"><mark>Identity</mark> <mark>Technology</mark> <mark>Markets</mark></p>
-    </div>
-  </header>
-
-  <section aria-labelledby="now">
-    <h2 id="now">Now</h2>
-    <div class="ventures">
-      <div class="venture">
-        <h3><a href="https://synestate.com">Synestate</a></h3>
-        <span class="role">Founder</span>
-        <p>My R&amp;D consultancy for financial market infrastructure, and the home of everything below.</p>
-      </div>
-      <div class="venture">
-        <h3><a href="https://ethmarketlab.com">ETH Market Lab</a></h3>
-        <span class="role">Venture builder</span>
-        <p>Venture builders from Ethiopia to Wall Street. We build simulations and working products for <mark class="hl">identity</mark>, <mark class="hl">technology</mark> and <mark class="hl">markets</mark>, and take them through regulatory sandboxes or straight to market.</p>
-      </div>
-      <div class="venture">
-        <h3><a href="https://ethlei.com">ETHLEI</a></h3>
-        <span class="role">Sister venture</span>
-        <p>A proposed Ethiopian issuer of Legal Entity Identifiers and vLEI credentials. The idea: identified at home, trusted everywhere, so local companies, banks and funds are recognized by foreign markets and buyers.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="thesis" aria-label="What connects the work">
-    <canvas class="topo-band" aria-hidden="true"></canvas>
-    <div class="inner">
-      <div class="thesis-text">
-        <blockquote>Every ledger is <span>a constitution.</span></blockquote>
-        <p>My work sits where technology, capital and new forms of money meet the state, the law and markets. That makes it political economy before it is engineering: someone keeps the ledger, someone sets the rules, and someone decides who gets a say.</p>
-        <p>Every system I build takes a position between centralized, decentralized and distributed. Markets need a center that can be held to account. Resilience needs no single point of failure. The craft is placing authority where it belongs, and making it earned rather than declared. Some of the best designs are old: societies that governed by assembly and rotating leadership long before computers.</p>
-      </div>
-      <figure class="baran">
-        <div class="nets">
-          <div><svg viewBox="0 0 120 120" role="img" aria-label="Centralized network"><g class="edges"><line x1="60.0" y1="60.0" x2="104.0" y2="60.0"/><line x1="60.0" y1="60.0" x2="95.6" y2="85.9"/><line x1="60.0" y1="60.0" x2="73.6" y2="101.8"/><line x1="60.0" y1="60.0" x2="46.4" y2="101.8"/><line x1="60.0" y1="60.0" x2="24.4" y2="85.9"/><line x1="60.0" y1="60.0" x2="16.0" y2="60.0"/><line x1="60.0" y1="60.0" x2="24.4" y2="34.1"/><line x1="60.0" y1="60.0" x2="46.4" y2="18.2"/><line x1="60.0" y1="60.0" x2="73.6" y2="18.2"/><line x1="60.0" y1="60.0" x2="95.6" y2="34.1"/></g><circle cx="60.0" cy="60.0" r="5.5" class="hub"/><circle cx="104.0" cy="60.0" r="3.6" class="node"/><circle cx="95.6" cy="85.9" r="3.6" class="node"/><circle cx="73.6" cy="101.8" r="3.6" class="node"/><circle cx="46.4" cy="101.8" r="3.6" class="node"/><circle cx="24.4" cy="85.9" r="3.6" class="node"/><circle cx="16.0" cy="60.0" r="3.6" class="node"/><circle cx="24.4" cy="34.1" r="3.6" class="node"/><circle cx="46.4" cy="18.2" r="3.6" class="node"/><circle cx="73.6" cy="18.2" r="3.6" class="node"/><circle cx="95.6" cy="34.1" r="3.6" class="node"/></svg><span>Centralized</span></div>
-          <div><svg viewBox="0 0 120 120" role="img" aria-label="Decentralized network"><g class="edges"><line x1="60.0" y1="60.0" x2="79.8" y2="79.8"/><line x1="79.8" y1="79.8" x2="111.3" y2="68.6"/><line x1="79.8" y1="79.8" x2="96.8" y2="96.8"/><line x1="79.8" y1="79.8" x2="68.6" y2="111.3"/><line x1="60.0" y1="60.0" x2="40.2" y2="79.8"/><line x1="40.2" y1="79.8" x2="51.4" y2="111.3"/><line x1="40.2" y1="79.8" x2="23.2" y2="96.8"/><line x1="40.2" y1="79.8" x2="8.7" y2="68.6"/><line x1="60.0" y1="60.0" x2="40.2" y2="40.2"/><line x1="40.2" y1="40.2" x2="8.7" y2="51.4"/><line x1="40.2" y1="40.2" x2="23.2" y2="23.2"/><line x1="40.2" y1="40.2" x2="51.4" y2="8.7"/><line x1="60.0" y1="60.0" x2="79.8" y2="40.2"/><line x1="79.8" y1="40.2" x2="68.6" y2="8.7"/><line x1="79.8" y1="40.2" x2="96.8" y2="23.2"/><line x1="79.8" y1="40.2" x2="111.3" y2="51.4"/></g><circle cx="60.0" cy="60.0" r="5.5" class="hub"/><circle cx="79.8" cy="79.8" r="5.5" class="hub"/><circle cx="111.3" cy="68.6" r="3.6" class="node"/><circle cx="96.8" cy="96.8" r="3.6" class="node"/><circle cx="68.6" cy="111.3" r="3.6" class="node"/><circle cx="40.2" cy="79.8" r="5.5" class="hub"/><circle cx="51.4" cy="111.3" r="3.6" class="node"/><circle cx="23.2" cy="96.8" r="3.6" class="node"/><circle cx="8.7" cy="68.6" r="3.6" class="node"/><circle cx="40.2" cy="40.2" r="5.5" class="hub"/><circle cx="8.7" cy="51.4" r="3.6" class="node"/><circle cx="23.2" cy="23.2" r="3.6" class="node"/><circle cx="51.4" cy="8.7" r="3.6" class="node"/><circle cx="79.8" cy="40.2" r="5.5" class="hub"/><circle cx="68.6" cy="8.7" r="3.6" class="node"/><circle cx="96.8" cy="23.2" r="3.6" class="node"/><circle cx="111.3" cy="51.4" r="3.6" class="node"/></svg><span>Decentralized</span></div>
-          <div><svg viewBox="0 0 120 120" role="img" aria-label="Distributed network"><g class="edges"><line x1="14.9" y1="18.5" x2="21.1" y2="42.8"/><line x1="14.9" y1="18.5" x2="44.4" y2="19.2"/><line x1="14.9" y1="18.5" x2="57.9" y2="45.6"/><line x1="44.4" y1="19.2" x2="57.9" y2="45.6"/><line x1="44.4" y1="19.2" x2="75.5" y2="12.8"/><line x1="75.5" y1="12.8" x2="96.2" y2="22.0"/><line x1="75.5" y1="12.8" x2="84.0" y2="45.7"/><line x1="96.2" y1="22.0" x2="109.7" y2="41.8"/><line x1="96.2" y1="22.0" x2="84.0" y2="45.7"/><line x1="21.1" y1="42.8" x2="44.4" y2="19.2"/><line x1="21.1" y1="42.8" x2="19.6" y2="78.4"/><line x1="57.9" y1="45.6" x2="84.0" y2="45.7"/><line x1="57.9" y1="45.6" x2="76.1" y2="68.8"/><line x1="84.0" y1="45.7" x2="76.1" y2="68.8"/><line x1="84.0" y1="45.7" x2="109.7" y2="41.8"/><line x1="109.7" y1="41.8" x2="105.1" y2="75.1"/><line x1="19.6" y1="78.4" x2="21.6" y2="96.4"/><line x1="19.6" y1="78.4" x2="46.3" y2="76.9"/><line x1="46.3" y1="76.9" x2="56.4" y2="101.7"/><line x1="46.3" y1="76.9" x2="76.1" y2="68.8"/><line x1="76.1" y1="68.8" x2="105.1" y2="75.1"/><line x1="105.1" y1="75.1" x2="110.6" y2="107.1"/><line x1="21.6" y1="96.4" x2="46.3" y2="76.9"/><line x1="21.6" y1="96.4" x2="56.4" y2="101.7"/><line x1="56.4" y1="101.7" x2="82.6" y2="106.5"/><line x1="82.6" y1="106.5" x2="110.6" y2="107.1"/><line x1="82.6" y1="106.5" x2="76.1" y2="68.8"/><line x1="110.6" y1="107.1" x2="76.1" y2="68.8"/></g><circle cx="14.9" cy="18.5" r="3.6" class="node"/><circle cx="44.4" cy="19.2" r="3.6" class="node"/><circle cx="75.5" cy="12.8" r="3.6" class="node"/><circle cx="96.2" cy="22.0" r="3.6" class="node"/><circle cx="21.1" cy="42.8" r="3.6" class="node"/><circle cx="57.9" cy="45.6" r="3.6" class="node"/><circle cx="84.0" cy="45.7" r="3.6" class="node"/><circle cx="109.7" cy="41.8" r="3.6" class="node"/><circle cx="19.6" cy="78.4" r="3.6" class="node"/><circle cx="46.3" cy="76.9" r="3.6" class="node"/><circle cx="76.1" cy="68.8" r="3.6" class="node"/><circle cx="105.1" cy="75.1" r="3.6" class="node"/><circle cx="21.6" cy="96.4" r="3.6" class="node"/><circle cx="56.4" cy="101.7" r="3.6" class="node"/><circle cx="82.6" cy="106.5" r="3.6" class="node"/><circle cx="110.6" cy="107.1" r="3.6" class="node"/></svg><span>Distributed</span></div>
-        </div>
-        <figcaption>After Paul Baran, <i>On Distributed Communications</i>, 1964.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section aria-labelledby="trust">
-    <h2 id="trust">Trust</h2>
-    <div>
-      <p class="intro">Trust is my longest running interest. I think it should be earned, depend on context, and be checkable, whether it is placed in a person, an organization, or an AI agent acting for one. The work below started with a 2014 paper and runs to what I am building now.</p>
-      <div class="accs">
-        <details class="acc">
-          <summary><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 11h7M9 14h5"/><circle cx="15" cy="18" r="1.6"/></svg>Promise Games</span><span class="role">2014 paper</span></summary>
-          <div class="body"><p>My paper <i>P2P Web of Trust Calculi and Promise Games</i>. Its core claims: an agent can only promise its own behavior, and reputation has to be earned. In 2026 I graded it against itself.</p><p><a href="blog/promise.html">Read the post</a></p></div>
-        </details>
-        <details class="acc">
-          <summary><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>Telos</span><span class="role">Research</span></summary>
-          <div class="body"><p>A commitment layer for agents on Ethereum. Each agent is bounded by a stated purpose and issues receipts for the promises it makes. It grows out of the TelosVM idea in the 2014 paper.</p><p>It lives at eth.et, my research on ETH as a liminal namespace where Ethiopia’s state trust systems and Ethereum can recognize each other.</p><p><a href="https://eth.et">Visit eth.et</a></p></div>
-        </details>
-        <details class="acc">
-          <summary><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h12V7l-6-4-6 4z"/><path d="M7 11h4M7 15h4"/><circle cx="19" cy="8" r="2"/><path d="M19 10v4l-4 3"/></svg>TAO</span><span class="role">Research</span></summary>
-          <div class="body"><p>Trustworthy Agentic Organizations, Synestate R&amp;D hosted at the Ethiopian Artificial Intelligence Institute. It ties AI agents to the organizations they act for with verifiable, cryptographic identity.</p><p><a href="https://tao.eth.et">Visit tao.eth.et</a></p></div>
-        </details>
-        <details class="acc">
-          <summary><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="2"/><circle cx="4.5" cy="17" r="2"/><circle cx="19.5" cy="17" r="2"/><path d="M10.6 6.2 5.6 15M13.4 6.2l5 8.8M6.5 17h11"/></svg>RaftScope.rs</span><span class="role">Open lab</span></summary>
-          <div class="body"><p>Raft consensus, visualized in Rust and WebAssembly, with a preset for Gada’s rotating leadership.</p><p><a href="blog/bg.html">Read the post</a></p></div>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <section aria-labelledby="interests">
-    <h2 id="interests">Interests</h2>
-    <ul class="threads accs">
-      <li><details class="acc">
-          <summary><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9 12 4l9 5M4 20h16M6 10v8M10 10v8M14 10v8M18 10v8"/></svg>Market infrastructure</span></summary>
-          <div class="body"><p>Exchanges, central securities depositories, custody, clearing and settlement, and the FIX, FAST and ISO&nbsp;20022 messages that pass between them. The plumbing that makes a market real.</p></div>
-        </details></li>
-      <li><details class="acc">
-          <summary><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="8.5" width="6" height="7" rx="1"/><rect x="15.5" y="8.5" width="6" height="7" rx="1"/><rect x="9" y="8.5" width="6" height="7" rx="1"/><path d="M5.5 15.5v3h13v-3M5.5 8.5v-3h13v3"/></svg>Distributed ledgers</span></summary>
-          <div class="body"><p>Ethereum, its enterprise clients and tokenized assets, connected to the ISO&nbsp;20022 rails banks already run. I use DLT where it earns its place: a shared ledger only makes sense when no single party should keep the books.</p></div>
-        </details></li>
-      <li><details class="acc">
-          <summary><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v8M12 14v8M2 12h8M14 12h8M5 5l5.6 5.6M13.4 13.4 19 19M19 5l-5.6 5.6M10.6 13.4 5 19"/></svg>Consensus &amp; governance</span></summary>
-          <div class="body"><p>Agreeing without a single ruler is one problem with many solutions, from P2P networks to DLT, and from Kubernetes to DAOs and Gada. Kubernetes means helmsman, from the same root as governor.</p></div>
-        </details></li>
-      <li><details class="acc">
-          <summary><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M3 20c.7-3.6 3-5.5 6-5.5 1.6 0 3 .5 4 1.5"/><path d="M15 15.5l2 2 4-4"/></svg>Agents &amp; agency</span></summary>
-          <div class="body"><p>Nietzsche opens the second essay of the <i>Genealogy of Morals</i> with an animal entitled to make promises. Agent trust starts there. Before an AI agent can act for us, it has to be able to promise and be held to its word.</p></div>
-        </details></li>
-      <li><details class="acc">
-          <summary><span class="t"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><circle cx="12" cy="15.5" r="3"/><circle cx="5" cy="17" r="1.5"/><circle cx="19" cy="17" r="1.5"/></svg>Multitude markets</span></summary>
-          <div class="body"><p>Plurality organized into structure: Whitman’s “I contain multitudes,” the assembly of multitudes in Asmarom Legesse’s <i>Gada</i>, <i>Medemer</i> (synergy) in Abiy’s political thought, and the prefix <a href="blog/syn.html"><mark class="hl">syn</mark></a>, as in <a href="https://synestate.com"><mark class="hl">Syn</mark>estate</a>.</p><p>Markets are one way a multitude acts together. I want them working for Ethiopia’s five priority sectors: agriculture, manufacturing, mining, tourism and technology.</p></div>
-        </details></li>
-    </ul>
-  </section>
-
-  <section aria-labelledby="path">
-    <h2 id="path">Path</h2>
-    <ol class="path">
-      <li>
-        <span class="place">Addis Ababa University</span>
-        <p>Studied engineering, then joined the faculty. Pioneered GPU based high performance computing in Ethiopia, co-organized <a href="https://addiscoder.com">AddisCoder</a>, and hosted an English radio show.</p>
-      </li>
-      <li>
-        <span class="place">Amsterdam</span>
-        <p>Graduate research in distributed systems at the University of Amsterdam, before venturing into industry. Wrote the <a href="#trust">Promise Games</a> paper, which anticipated Ethereum, DAOs and multi agent systems, and made BG, a new media artwork about governance.</p>
-      </li>
-      <li>
-        <span class="place">New York</span>
-        <p>Lead Architect at Bank of America.</p>
-      </li>
-      <li>
-        <span class="place">Addis Ababa</span>
-        <p>CTO and Advisor at the Ethiopian Securities Exchange (ESX).</p>
-      </li>
-      <li class="now">
-        <span class="place">Both</span>
-        <p>Founded Synestate, ETH Market Lab and ETHLEI.</p>
-      </li>
-    </ol>
-  </section>
-
-  <section aria-labelledby="listen">
-    <h2 id="listen">Podcast &amp; writing</h2>
-    <div>
-      <div class="podcast">
-        <div class="pod-head"><svg class="ico pod-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8.5 21h7"/></svg><h3><a href="https://ontrusting.com">On Trusting</a></h3></div>
-        <p>A podcast, and also how I reflect. I talk with the people who build trust into markets, identity and institutions, and use the conversations to think through my own work. Five seasons of eight episodes.</p>
-        <p class="nod">The name, and the habit of reflection, are a nod to Ken Thompson’s <mark><cite>Reflections on Trusting Trust</cite> (1984)</mark></p>
-        <p><a href="https://ontrusting.com">Listen at ontrusting.com</a></p>
-      </div>
-      <ul class="posts">
-        <li><a href="blog/promise.html">Graduate research</a><span class="about">A 2014 paper on trust, graded twelve years later</span></li>
-        <li><a href="blog/bg.html">BG + Raft</a><span class="about">Consensus protocols as governance</span></li>
-        <li><a href="blog/multitudes.html">Multitudes</a><span class="about">Whitman and Gada</span></li>
-        <li><a href="blog/syn.html">SYN</a><span class="about">Synesthesia, synergy, synecdoche</span></li>
-        <li><a href="name.html">Name</a><span class="about">Naol, Duga, Jebessa, and the others</span></li>
-        <li><a href="Eth.html">Eth</a><span class="about">The D in Duga</span></li>
-        <li><a href="blog/index.html">All posts</a><span class="about"></span></li>
+<canvas class="bgfx" id="bgfx" aria-hidden="true"></canvas>
+<div class="ctrl">
+  <button class="theme-btn" type="button" aria-label="Switch to light mode">☼</button>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="social" aria-label="Open links menu"><span></span><span></span><span></span></button>
+  <nav class="social" id="social" aria-label="Links" hidden>
+    <div class="grp">
+      <p class="gh">Ventures</p>
+      <ul>
+        <li><a href="https://synestate.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6"/></svg><span>Synestate</span></a></li>
+        <li><a href="https://ethmarketlab.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><path d="M7.5 15h9"/></svg><span>ETH Market Lab</span></a></li>
+        <li><a href="https://ethlei.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16c.6-1.6 1.8-2.4 3.2-2.4s2.6.8 3.2 2.4M15 10h3M15 13.5h3"/></svg><span>ETHLEI</span></a></li>
+        <li><a href="https://ethtrusthub.com"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="10" r="6"/><path d="m9 15-1.5 6L12 19l4.5 2L15 15"/><path d="m9.5 10 1.8 1.8 3.2-3.3"/></svg><span>ETH Trust Hub</span></a></li>
       </ul>
     </div>
-  </section>
-
-  <footer>
-    <!-- TODO: replace each href with your profile URL from the current site -->
-    <nav aria-label="Elsewhere">
-      <a href="https://x.com/">X</a>
-      <a href="https://www.linkedin.com/">LinkedIn</a>
-      <a href="https://medium.com/">Medium</a>
-      <a href="https://github.com/">GitHub</a>
-      <a href="https://keybase.io/">Keybase</a>
-    </nav>
-    <span class="muted">© 2014 to 2026. Myself.</span>
-  </footer>
-
+    <div class="grp">
+      <p class="gh">Research</p>
+      <ul>
+        <li><a href="https://tao.eth.et"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M3 20c.7-3.6 3-5.5 6-5.5 1.6 0 3 .5 4 1.5"/><path d="M15 15.5l2 2 4-4"/></svg><span>TAO</span></a></li>
+        <li><a href="https://eth.et"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg><span>Telos</span></a></li>
+        <li><a href="https://naolduga.com/raftscope-rs/lab.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="2"/><circle cx="4.5" cy="17" r="2"/><circle cx="19.5" cy="17" r="2"/><path d="M10.6 6.2 5.6 15M13.4 6.2l5 8.8M6.5 17h11"/></svg><span>RaftScope</span></a></li>
+      </ul>
+    </div>
+    <div class="grp">
+      <p class="gh">Words</p>
+      <ul>
+        <li><a href="https://ontrusting.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8.5 21h7"/></svg><span>On Trusting</span></a></li>
+        <li><a href="blog/index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg><span>Blog</span></a></li>
+        <li><a href="blog/promise.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 11h7M9 14h5"/></svg><span>Promise Games</span></a></li>
+      </ul>
+    </div>
+    <div class="grp">
+      <p class="gh">Connect</p>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/naolduga"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg><span>LinkedIn</span></a></li>
+        <li><a href="https://x.com/naolduga"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><span>X</span></a></li>
+        <li><a href="https://github.com/naolduga"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg><span>GitHub</span></a></li>
+        <li><a href="https://medium.com/@naolduga"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 11h7M9 14h5"/></svg><span>Medium</span></a></li>
+        <li><a href="https://keybase.io/naolduga"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3M14 9l2 2"/></svg><span>Keybase</span></a></li>
+      </ul>
+    </div>
+    <div class="mailrow"><button class="copy" type="button" data-copy="root@synestate.com" aria-label="Copy email address root@synestate.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 7 8.5-7"/></svg><span class="addr">root@synestate.com</span><span class="cp">Copy</span></button></div>
+  </nav>
 </div>
+<main>
+  <div class="intro">
+  <span class="glyph" aria-hidden="true">ቾ</span>
+  <h1 aria-label="Naol Duga"><span aria-hidden="true"><span class="ini">N</span><span class="sc">aol</span> <span class="ini">D</span><span class="sc">uga</span></span></h1>
+  <p class="line">I work on <em class="trust">trust</em> as infrastructure for principals and their agents, from ETH to Wall&nbsp;Street.</p>
+  <p class="tags" aria-label="Focus"><span>Identity</span><span>Technology</span><span>Markets</span></p>
+    <p class="also">Beyond these, I dabble in <span>philosophy</span>, <span>jazz</span>, <span>cyphers</span>, <span>new&nbsp;media</span> and <span>aesthetics</span>.</p>
+  </div>
+  <div class="side">
+  <nav class="penta" aria-label="Links">
+    <div class="spin">
+      <svg viewBox="-100 -100 200 200" aria-hidden="true">
+        <circle r="92" class="ring"/>
+        <path d="M0.00 -92.00 L87.50 -28.43 L54.08 74.43 L-54.08 74.43 L-87.50 -28.43 Z" class="pent"/>
+        <path d="M0.00 -92.00 L54.08 74.43 L-87.50 -28.43 L87.50 -28.43 L-54.08 74.43 Z" class="star"/>
+        <circle r="1.9" class="pulse"><animateMotion dur="14s" begin="0s" repeatCount="indefinite" path="M0.00 -92.00 L54.08 74.43 L-87.50 -28.43 L87.50 -28.43 L-54.08 74.43 Z"/></circle><circle r="1.9" class="pulse"><animateMotion dur="14s" begin="-4.7s" repeatCount="indefinite" path="M0.00 -92.00 L54.08 74.43 L-87.50 -28.43 L87.50 -28.43 L-54.08 74.43 Z"/></circle><circle r="1.9" class="pulse"><animateMotion dur="14s" begin="-9.4s" repeatCount="indefinite" path="M0.00 -92.00 L54.08 74.43 L-87.50 -28.43 L87.50 -28.43 L-54.08 74.43 Z"/></circle>
+      </svg>
+      <a class="node" href="https://synestate.com" title="Synestate (company)" style="--a:-90deg;--dot:#A9843B"><span class="c"><span class="pill"><svg class="pi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6"/></svg>Synestate</span></span></a>
+      <a class="node" href="https://ethmarketlab.com" title="ETH Market Lab (venture builder)" style="--a:-18deg;--dot:#5B6838"><span class="c"><span class="pill"><svg class="pi" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><path d="M7.5 15h9"/></svg>ETH Market Lab</span></span></a>
+      <a class="node" href="https://ethlei.com" title="ETHLEI (entity identity)" style="--a:54deg;--dot:#D6A54C"><span class="c"><span class="pill"><svg class="pi" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16c.6-1.6 1.8-2.4 3.2-2.4s2.6.8 3.2 2.4M15 10h3M15 13.5h3"/></svg>ETHLEI</span></span></a>
+      <a class="node" href="https://ontrusting.com" title="On Trusting (podcast)" style="--a:126deg;--dot:#A4482F"><span class="c"><span class="pill"><svg class="pi" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8.5 21h7"/></svg>On Trusting</span></span></a>
+      <a class="node" href="blog/index.html" title="Writing (blog)" style="--a:198deg;--dot:#8C7B68"><span class="c"><span class="pill"><svg class="pi" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg>Writing</span></span></a>
+    </div>
+  </nav>
+  </div>
+</main>
 <script>
-  // theme: dark by default, remembered per browser
-  (function(){
-    var root=document.documentElement, btns=document.querySelectorAll('.theme-btn');
-    function sync(){
-      var dark=root.dataset.theme==='dark';
-      btns.forEach(function(b){b.textContent=dark?'☼':'☾';b.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');});
+(function(){var r=document.documentElement,b=document.querySelector('.theme-btn');
+function s(){var d=r.dataset.theme==='dark';b.textContent=d?'☼':'☾';b.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');}
+b.addEventListener('click',function(){r.dataset.theme=r.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}s();});s();})();
+</script>
+<div class="ticker" aria-hidden="true"><div class="track"><div class="run"><span>ETH <i class="up">▲</i></span><span>TRUST <i class="up">▲</i></span><span>IDENTITY <i class="up">▲</i></span><span>TECHNOLOGY <i class="up">▲</i></span><span>MARKETS <i class="up">▲</i></span><span>PRINCIPALS <i class="fl">◆</i></span><span>AGENTS <i class="up">▲</i></span><span>LEDGERS <i class="fl">◆</i></span><span>CUSTODY <i class="up">▲</i></span><span>LEI <i class="up">▲</i></span><span>ISO 20022 <i class="fl">◆</i></span><span>ADDIS ABABA <i class="fl">◆</i></span><span>NEW YORK <i class="fl">◆</i></span><span>WALL STREET <i class="up">▲</i></span><span>ON TRUSTING <i class="fl">◆</i></span></div><div class="run"><span>ETH <i class="up">▲</i></span><span>TRUST <i class="up">▲</i></span><span>IDENTITY <i class="up">▲</i></span><span>TECHNOLOGY <i class="up">▲</i></span><span>MARKETS <i class="up">▲</i></span><span>PRINCIPALS <i class="fl">◆</i></span><span>AGENTS <i class="up">▲</i></span><span>LEDGERS <i class="fl">◆</i></span><span>CUSTODY <i class="up">▲</i></span><span>LEI <i class="up">▲</i></span><span>ISO 20022 <i class="fl">◆</i></span><span>ADDIS ABABA <i class="fl">◆</i></span><span>NEW YORK <i class="fl">◆</i></span><span>WALL STREET <i class="up">▲</i></span><span>ON TRUSTING <i class="fl">◆</i></span></div></div></div>
+<script>
+(function(){var b=document.querySelector('.burger'),m=document.getElementById('social');
+function set(o){b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close links menu':'Open links menu');m.hidden=!o;}
+b.addEventListener('click',function(e){e.stopPropagation();set(m.hidden);if(!m.hidden)m.querySelector('a').focus();});
+document.addEventListener('click',function(e){if(!m.hidden&&!m.contains(e.target))set(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden){set(false);b.focus();}});})();
+</script>
+<script>
+(function(){
+  var cv=document.getElementById('bgfx'),c=cv.getContext('2d'),root=document.documentElement;
+  var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var W,H,dpr,G,P=[];
+  function css(v){return getComputedStyle(root).getPropertyValue(v).trim();}
+  function rgba(hex,a){hex=hex.replace('#','');var n=parseInt(hex,16);return 'rgba('+(n>>16&255)+','+(n>>8&255)+','+(n&255)+','+a+')';}
+  function rand(a,b){return a+Math.random()*(b-a);}
+  function setup(){
+    dpr=Math.min(window.devicePixelRatio||1,2);W=innerWidth;H=innerHeight;
+    cv.width=W*dpr;cv.height=H*dpr;c.setTransform(dpr,0,0,dpr,0,0);
+    var mob=W<860;
+    G={x:mob?W*.5:W*.74,y:mob?H*.62:H*.52,r:mob?Math.min(W,H)*.62:Math.min(W,H)*.6};
+    var n=mob?5:8;P=[];
+    for(var i=0;i<n;i++){
+      var k=Math.floor(rand(2,5)),ag=[];
+      for(var j=0;j<k;j++)ag.push({r:rand(16,38),a:rand(0,6.28),s:rand(.15,.45)*(Math.random()<.5?-1:1),tilt:rand(.45,1)});
+      P.push({x:rand(0,W),y:rand(0,H),vx:rand(-.06,.06),vy:rand(-.05,.05),ag:ag,ph:rand(0,6.28)});
     }
-    btns.forEach(function(b){b.addEventListener('click',function(){
-      root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';
-      try{localStorage.setItem('theme',root.dataset.theme);}catch(e){}
-      sync();btns.forEach(function(x){x.classList.toggle('spin');});
-      document.dispatchEvent(new Event('themechange'));
-    });});
-    sync();
-  })();
-
-  // menu: collapses on small screens, links scroll to their section, current section is underlined
-  (function(){
-    var nav=document.querySelector('.topnav'),btn=nav.querySelector('.menu-btn'),root=document.documentElement;
-    function setOpen(o){nav.classList.toggle('open',o);btn.setAttribute('aria-expanded',o);btn.textContent=o?'Close':'Menu';}
-    btn.addEventListener('click',function(){setOpen(!nav.classList.contains('open'));});
-    nav.querySelectorAll('ul a, .mark').forEach(function(a){a.addEventListener('click',function(){setOpen(false);});});
-    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){setOpen(false);btn.focus();}});
-    document.addEventListener('click',function(e){if(nav.classList.contains('open')&&!nav.contains(e.target))setOpen(false);});
-
-    // keep headings clear of the sticky bar, whatever its height
-    function navH(){root.style.setProperty('--navh',nav.offsetHeight+'px');}
-    navH();window.addEventListener('resize',navH);
-
-    var hero=document.getElementById('top');
-    new IntersectionObserver(function(e){nav.classList.toggle('scrolled',!e[0].isIntersecting);},{rootMargin:'-60px 0px 0px 0px'}).observe(hero.querySelector('h1'));
-
-    var items=[].slice.call(nav.querySelectorAll('ul a')).map(function(a){
-      var h=document.getElementById(a.hash.slice(1));return {a:a,sec:h.closest('section')||h};
+  }
+  function globe(t,ink,brass){
+    var rot=t*0.00004, tilt=-0.38, R=G.r;
+    c.lineWidth=.6;
+    function proj(lat,lon){
+      var x=Math.cos(lat)*Math.sin(lon+rot),y=Math.sin(lat),z=Math.cos(lat)*Math.cos(lon+rot);
+      var y2=y*Math.cos(tilt)-z*Math.sin(tilt),z2=y*Math.sin(tilt)+z*Math.cos(tilt);
+      return [G.x+x*R,G.y-y2*R,z2];
+    }
+    function line(pts){
+      for(var i=1;i<pts.length;i++){var a=pts[i-1],b=pts[i],z=(a[2]+b[2])/2;
+        c.strokeStyle=rgba(ink,z>0?.07*z+.02:.018);c.beginPath();c.moveTo(a[0],a[1]);c.lineTo(b[0],b[1]);c.stroke();}
+    }
+    for(var la=-60;la<=60;la+=20){var pts=[];for(var lo=0;lo<=360;lo+=6)pts.push(proj(la*Math.PI/180,lo*Math.PI/180));line(pts);}
+    for(var lo=0;lo<180;lo+=20){var pts=[];for(var la=-90;la<=90;la+=5)pts.push(proj(la*Math.PI/180,lo*Math.PI/180));
+      var back=[];for(var la2=90;la2>=-90;la2-=5)back.push(proj(la2*Math.PI/180,(lo+180)*Math.PI/180));line(pts.concat(back));}
+    c.strokeStyle=rgba(ink,.06);c.beginPath();c.arc(G.x,G.y,R,0,6.283);c.stroke();
+    // two cities, softly marked
+    [[9.0,38.75],[40.7,-74.0]].forEach(function(ll){var p=proj(ll[0]*Math.PI/180,ll[1]*Math.PI/180);
+      if(p[2]>0){c.fillStyle=rgba(brass,.25*p[2]+.05);c.beginPath();c.arc(p[0],p[1],2.2,0,6.283);c.fill();}});
+  }
+  function frame(t){
+    var ink=css('--ink')||'#E7DDCD',brass=css('--brass')||'#C4A266',green=css('--green')||'#A3AE7E';
+    c.clearRect(0,0,W,H);
+    globe(t,ink,brass);
+    P.forEach(function(p){
+      if(!still){p.x+=p.vx;p.y+=p.vy;if(p.x<-60)p.x=W+60;if(p.x>W+60)p.x=-60;if(p.y<-60)p.y=H+60;if(p.y>H+60)p.y=-60;}
+      p.ag.forEach(function(a){
+        var ang=a.a+(still?0:t*0.001*a.s),ax=p.x+Math.cos(ang)*a.r,ay=p.y+Math.sin(ang)*a.r*a.tilt;
+        c.strokeStyle=rgba(green,.13);c.lineWidth=.6;c.beginPath();c.moveTo(p.x,p.y);c.lineTo(ax,ay);c.stroke();
+        c.fillStyle=rgba(green,.42);c.beginPath();c.arc(ax,ay,1.4,0,6.283);c.fill();
+      });
+      var pulse=still?0:(Math.sin(t*0.0012+p.ph)+1)/2;
+      c.strokeStyle=rgba(brass,.12+.1*pulse);c.lineWidth=.6;c.beginPath();c.arc(p.x,p.y,5+3*pulse,0,6.283);c.stroke();
+      c.fillStyle=rgba(brass,.5);c.beginPath();c.arc(p.x,p.y,2.6,0,6.283);c.fill();
     });
-    function mark(){
-      var line=nav.getBoundingClientRect().bottom+48, cur=null;
-      items.forEach(function(it){if(it.sec.getBoundingClientRect().top<=line)cur=it;});
-      if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)cur=items[items.length-1];
-      items.forEach(function(it){if(it===cur)it.a.setAttribute('aria-current','true');else it.a.removeAttribute('aria-current');});
-    }
-    var tick=false;window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(function(){mark();tick=false;});}},{passive:true});
-    window.addEventListener('resize',mark);mark();
-  })();
-
-  // Topographic background. Seeded noise, so the same "terrain" every visit.
-  (function(){
-    function noise(seed){
-      var p=new Uint8Array(512),r=seed;for(var i=0;i<256;i++)p[i]=i;
-      for(i=255;i>0;i--){r=(r*16807)%2147483647;var j=r%(i+1),t=p[i];p[i]=p[j];p[j]=t;}
-      for(i=0;i<256;i++)p[i+256]=p[i];
-      function f(t){return t*t*(3-2*t)}
-      function h(x,y){return p[p[x&255]+(y&255)]/255}
-      function n(x,y){var xi=Math.floor(x),yi=Math.floor(y),xf=x-xi,yf=y-yi,u=f(xf),v=f(yf);
-        var a=h(xi,yi),b=h(xi+1,yi),c=h(xi,yi+1),d=h(xi+1,yi+1);
-        return a+(b-a)*u+(c-a)*v+(a-b-c+d)*u*v;}
-      return function(x,y){return n(x,y)*.55+n(x*2.1+7,y*2.1+3)*.28+n(x*4.3+11,y*4.3+5)*.17;};
-    }
-    var field=noise(1975);
-    function draw(cv,minor,major,scale,offY){
-      var dpr=Math.min(window.devicePixelRatio||1,2),w=cv.clientWidth,h=cv.clientHeight;
-      if(!w||!h)return;
-      cv.width=w*dpr;cv.height=h*dpr;var c=cv.getContext('2d');c.scale(dpr,dpr);
-      var step=7,cols=Math.ceil(w/step)+1,rows=Math.ceil(h/step)+1,v=new Float32Array(cols*rows);
-      for(var y=0;y<rows;y++)for(var x=0;x<cols;x++)v[y*cols+x]=field(x*step/scale,(y*step+offY)/scale);
-      var levels=22;
-      for(var L=1;L<levels;L++){
-        var t=L/levels;c.beginPath();
-        for(y=0;y<rows-1;y++)for(x=0;x<cols-1;x++){
-          var a=v[y*cols+x],b=v[y*cols+x+1],d=v[(y+1)*cols+x],e=v[(y+1)*cols+x+1];
-          var k=(a>t?8:0)|(b>t?4:0)|(e>t?2:0)|(d>t?1:0);if(k===0||k===15)continue;
-          var X=x*step,Y=y*step,pts=[];
-          function lerp(p,q){return (t-p)/(q-p)}
-          if((a>t)!==(b>t))pts.push([X+step*lerp(a,b),Y]);
-          if((b>t)!==(e>t))pts.push([X+step,Y+step*lerp(b,e)]);
-          if((d>t)!==(e>t))pts.push([X+step*lerp(d,e),Y+step]);
-          if((a>t)!==(d>t))pts.push([X,Y+step*lerp(a,d)]);
-          for(var i=0;i+1<pts.length;i+=2){c.moveTo(pts[i][0],pts[i][1]);c.lineTo(pts[i+1][0],pts[i+1][1]);}
-        }
-        var idx=L%5===0;c.strokeStyle=idx?major:minor;c.lineWidth=idx?1.1:.7;c.stroke();
-      }
-    }
-    var bg=document.getElementById('topo'),band=document.querySelector('.topo-band'),lastW=0;
-    function render(force){
-      if(!force&&window.innerWidth===lastW)return;lastW=window.innerWidth;
-      var dk=document.documentElement.dataset.theme==='dark';
-      draw(bg,dk?'rgba(255,255,255,.06)':'rgba(0,0,0,.06)',dk?'rgba(255,255,255,.12)':'rgba(0,0,0,.12)',260,0);
-      draw(band,'rgba(252,209,22,.10)','rgba(252,209,22,.22)',220,900);
-    }
-    render(true);document.addEventListener('themechange',function(){render(true);});var to;window.addEventListener('resize',function(){clearTimeout(to);to=setTimeout(render,150);});
-  })();
+    if(!still)requestAnimationFrame(frame);
+  }
+  setup();var to;addEventListener('resize',function(){clearTimeout(to);to=setTimeout(function(){setup();if(still)frame(0);},150);});
+  if(still)frame(0);else requestAnimationFrame(frame);
+  document.querySelector('.theme-btn').addEventListener('click',function(){if(still)setTimeout(function(){frame(0);},0);});
+})();
+</script>
+<script>
+document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(e){
+  e.stopPropagation();var t=b.dataset.copy,cp=b.querySelector('.cp');
+  function ok(){b.classList.add('done');cp.textContent='Copied';setTimeout(function(){b.classList.remove('done');cp.textContent='Copy';},1800);}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,fallback);}else fallback();
+  function fallback(){var r=document.createRange();r.selectNodeContents(b.querySelector('.addr'));var sel=getSelection();sel.removeAllRanges();sel.addRange(r);
+    try{document.execCommand('copy');ok();}catch(err){cp.textContent='Select';}}
+});});
 </script>
 </body>
 </html>

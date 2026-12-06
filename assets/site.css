@@ -1,3 +1,6 @@
+@font-face{font-family:'Old Standard TT';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/old-standard-tt-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Old Standard TT';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/old-standard-tt-latin-400-italic.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Old Standard TT';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/old-standard-tt-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:'Gloock';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/gloock-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:'Gloock';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/gloock-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
 @font-face{font-family:'Public Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/public-sans-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
@@ -169,3 +172,43 @@ pre.code .k{color:#3FBF73}pre.code .s{color:var(--yellow)}
 
 .tch{color:var(--adey);font-family:"Noto Serif Ethiopic",serif;font-weight:700}
 .ini{color:var(--green)}
+
+/* desert palette: charcoal, bone, olive, rust, ochre, brass */
+:root,html[data-theme="light"]{
+  --sage:#ECE2D0; --sage-deep:#D5C6AB; --ink:#2B2420; --ink-soft:#6E5F50; --paper:#F4EDE1;
+  --abay:#5B6838; --green:#5B6838;   /* olive */
+  --red:#A4482F;  --clay:#A4482F;    /* rust */
+  --yellow:#D6A54C;                  /* ochre */
+  --adey:#A9843B;                    /* brass */
+  --band:#2B2420; --band-text:#E4D9C6; --band-muted:#A8998A; --nav-bg:rgba(236,226,208,.9);
+  --panel:rgba(43,36,32,.045); --node:#2B2420; --code-bg:#2B2420; --code-ink:#E4D9C6;
+  --topo-a:rgba(80,58,40,.07); --topo-b:rgba(80,58,40,.14);
+}
+html[data-theme="dark"]{
+  --sage:#1E1915; --sage-deep:#3A3129; --ink:#ECE2D0; --ink-soft:#B2A38F; --paper:#F4EDE1;
+  --abay:#9AA56E; --green:#9AA56E;
+  --red:#C9714F;  --clay:#C9714F;
+  --yellow:#DDB264;
+  --adey:#C9A256;
+  --band:#2C3021; --band-text:#E4D9C6; --band-muted:#A9A58F; --nav-bg:rgba(30,25,21,.88);
+  --panel:rgba(236,226,208,.05); --node:#4A4038; --code-bg:#14110E; --code-ink:#E4D9C6;
+}
+::selection{background:var(--yellow);color:#2B2420}
+/* vintage paper grain over everything */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.09;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .22 0 0 0 0 .15 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+html[data-theme="dark"] body::after{mix-blend-mode:screen;opacity:.05}
+
+pre.code .k{color:#9AA56E}pre.code .s{color:#DDB264}
+.card .state{color:#F4EDE1}
+.card.unknown .state{color:#2B2420}
+
+/* 1920s paper, matching the homepage */
+:root,html[data-theme="light"]{--sage:#E8DCC2;--sage-deep:#C9B898;--ink:#231A12;--ink-soft:#5E4E3C;--abay:#4E5A33;--green:#4E5A33;--adey:#8A6424;--clay:#8E3F27;--red:#8E3F27;--panel:rgba(60,38,14,.05);--nav-bg:rgba(232,220,194,.92)}
+html[data-theme="dark"]{--sage:#16120E;--sage-deep:#3A3027;--ink:#E9DDC4;--ink-soft:#A89880;--abay:#A2A877;--green:#A2A877;--adey:#C29A55;--clay:#C97A5C;--red:#C97A5C;--panel:rgba(233,221,196,.04);--nav-bg:rgba(22,18,14,.9)}
+body{font-family:"Old Standard TT",Georgia,serif;font-size:1.1rem}
+body::after{opacity:.16;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+html[data-theme="dark"] body::after{mix-blend-mode:screen;opacity:.07}
+.post-head{border-bottom:3px double var(--ink)}
+.card,.figframe,.sidenote{border-radius:2px}

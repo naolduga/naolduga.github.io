@@ -53,7 +53,7 @@
     function render(force){
       if(!force&&window.innerWidth===lastW)return;lastW=window.innerWidth;
       var dk=document.documentElement.dataset.theme==='dark';
-      draw(bg,dk?'rgba(255,255,255,.06)':'rgba(0,0,0,.06)',dk?'rgba(255,255,255,.12)':'rgba(0,0,0,.12)',260,0);
+      draw(bg,dk?'rgba(236,226,208,.05)':'rgba(80,58,40,.07)',dk?'rgba(236,226,208,.10)':'rgba(80,58,40,.14)',260,0);
       if(band)draw(band,'rgba(226,166,42,.10)','rgba(226,166,42,.22)',220,900);
     }
     render(true);document.addEventListener('themechange',function(){render(true);});var to;window.addEventListener('resize',function(){clearTimeout(to);to=setTimeout(render,150);});
